@@ -1,32 +1,28 @@
-# Hi, I'm Lucía 👋
+# Hi, I'm Lucía Gómez Barros
 
-I'm a Biomedical Engineering student at Universidade de Vigo, interested in computational medicine, numerical simulation, biomedical signal processing and applied machine learning.
+I am a Biomedical Engineering undergraduate at the University of Vigo with a strong interest in **data science, applied mathematics and computer science**.
 
-My work combines engineering, programming and biomedical applications, with projects ranging from vascular flow simulation and biomedical signal processing to machine learning and healthcare data analysis.
+My interests span statistical learning, algorithms, data-intensive systems and scientific computing. I enjoy working from mathematical foundations to computational implementations, with an emphasis on correctness, efficiency, numerical analysis and reproducibility. Biomedical data and engineering provide a natural application domain for these interests.
 
-## About me
+## Selected projects
 
-- Biomedical Engineering student at Universidade de Vigo.
-- Interested in computational medicine, numerical methods and biomedical data science.
-- Previous experience working with vascular simulation tools during a summer research experience at UCL (University College London).
-- Currently building a technical portfolio focused on biomedical engineering, simulation, signal processing and applied machine learning.
+| Project | Technical focus |
+| --- | --- |
+| [WaveStore](https://github.com/lucia-barros/wavestore) | **Database systems and data structures.** C11 storage and query engine featuring B+ tree indexing, page caching, lossless compression and range queries, benchmarked against SQLite, DuckDB and Parquet. |
+| [SurvOpt](https://github.com/lucia-barros/survopt) | **Statistical learning and numerical optimization.** Penalized Cox regression implemented from scratch in Python, using Newton–Raphson, elastic-net coordinate descent and numerical validation. |
+| [Ultrasound Assignment Repair](https://github.com/lucia-barros/ultrasound-assignment-repair) | **Algorithms and discrete optimization.** Graph-based assignment repair using bipartite matching and shortest augmenting paths, with correctness and complexity analysis in C11. |
+| [Finite-Volume Methods for Hyperbolic PDEs](https://github.com/lucia-barros/finite-volume-hyperbolic-pdes-matlab) | **Scientific computing and numerical analysis.** MATLAB implementations of finite-volume schemes, Riemann solvers and high-order methods, with stability and convergence studies. |
+| [DNA Methylation Classification](https://github.com/lucia-barros/ependymoma-methylation-classification) | **Machine learning and high-dimensional data.** Comparison of PCA, autoencoders and regularized classification in R, with nested cross-validation and independent-cohort evaluation. |
+| [QUIROFLOW](https://github.com/lucia-barros/quiroflow) | **Software engineering.** React and TypeScript prototype built around event-based workflow modelling, state management and automated tests. |
+| [PIC18 Blood Pressure Monitor](https://github.com/lucia-barros/pic18-blood-pressure-monitor) | **Embedded systems.** Interrupt-driven C firmware integrating data acquisition, finite-state machines and hardware communication in an academic group project. |
 
-## Main interests
+## Research experience
 
-- Computational medicine
-- Numerical simulation of biomedical systems
-- Biomedical signal processing
-- Machine learning and data science
-- Clinical and healthcare data analysis
-- Embedded systems for medical devices
+- **University College London (UCL):** vascular flow modelling and computational simulation.
+- **CITMAGA:** numerical methods for hyperbolic conservation laws and computational fluid dynamics.
+- **Bachelor's thesis:** data-driven estimation of blood pressure from physiological waveforms, combining signal processing and machine learning (ongoing).
 
-## Projects I'm working on
+## Languages and tools
 
-- **Vascular flow simulation** — numerical modelling applied to biomedical fluid dynamics.
-- **Apnea detection from respiratory signals** — biomedical signal processing in MATLAB.
-- **PIC18 blood pressure monitor** — embedded C firmware for a biomedical instrumentation system.
-- **Clinical biostatistics in R** — ROC analysis, logistic regression and medical statistics.
+Python · C · R · MATLAB · SQL · TypeScript · NumPy · SciPy · Git · CMake · SQLite · DuckDB
 
-## Tools and languages
-
-Python · MATLAB · R · C · SQL · Git · Numerical methods · Machine learning
