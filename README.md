@@ -18,6 +18,7 @@ My interests span statistical learning, algorithms, data-intensive systems and s
 
 ## Research experience
 
+- **Boston Children's Hospital (Harvard Medical School-affiliated):** ongoing research collaboration on foundation models for brain MRI, focusing on model evaluation and reproducibility.
 - **University College London (UCL):** vascular flow modelling and computational simulation.
 - **CITMAGA:** numerical methods for hyperbolic conservation laws and computational fluid dynamics.
 - **Bachelor's thesis:** data-driven estimation of blood pressure from physiological waveforms, combining signal processing and machine learning (ongoing).
